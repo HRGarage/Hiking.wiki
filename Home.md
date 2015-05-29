@@ -1,6 +1,6 @@
 # Welcome to the Hiking wiki!
 
-Visiting hikingupward.com, you will see a well utilized and slightly outdated but very functional web application for hikers to find and share data about hiking trails in the Mid Atlantic. Sadly, there isnt a mobile app and from what I can tell, it is maintained by one or two dedicated and generous people who I would like to thank. At the same time, I look at it and think, this could be even better and would like to find a way to do that. Not to out-do some great work that has already been done, but to evolve it to something even more.
+Visiting [Hiking Upward](http://www.hikingupward.com/), you will see a well utilized and slightly outdated but very functional web application for hikers to find and share data about hiking trails in the Mid Atlantic. Sadly, there isnt a mobile app and from what I can tell, it is maintained by one or two dedicated and generous people who I would like to thank. At the same time, I look at it and think, this could be even better and would like to find a way to do that. Not to out-do some great work that has already been done, but to evolve it to something even more.
 
 So with that objective in mind, I am going to start working on ways to improve on the experience and use I have gotten out of Hiking Upward.
 
